@@ -1,0 +1,4 @@
+# CABINET KO - the game page is open to search engines and link previews.
+# /v/ holds unchanged older builds, kept only so that old replay links keep working.
+User-agent: *
+Disallow: /v/
