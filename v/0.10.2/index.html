@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png" />
+    <meta name="apple-mobile-web-app-title" content="CABINET KO" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="theme-color" content="#0e1220" />
+    <link rel="stylesheet" href="./style.css">
+    <style>
+      @font-face { font-family: 'VT323'; src: url('assets/fonts/VT323-Regular.ttf') format('truetype'); font-display: block; }
+      @font-face { font-family: 'Press Start 2P'; src: url('assets/fonts/PressStart2P-Regular.ttf') format('truetype'); font-display: block; }
+    </style>
+    <script src="./fontload.js"></script>
+    <title>CABINET KO - Free Browser Fighting Game</title>
+    <link rel="canonical" href="https://play.cabinetko.com/" />
+    <meta name="description" content="CABINET KO - a browser arcade fighting game. Eight caricature world leaders, one cabinet. Play solo, two players on one keyboard, or watch the CPU fight." />
+  <script src="./archive.js"></script>
+  <script type="module" crossorigin src="./assets/index-BFAIdoXO.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/phaser-C3anMWhf.js">
+</head>
+<body>
+    <div id="app">
+        <div id="game-container"></div>
+    </div>
+    <noscript>
+        <div style="position:fixed;inset:0;z-index:95;display:flex;align-items:center;justify-content:center;background:#0e1220;color:#ffcc44;font-family:monospace;text-align:center;padding:24px">
+            CABINET KO is a free arcade fighting game that runs in the browser. It needs JavaScript to play.
+        </div>
+    </noscript>
+    <div id="boot" role="status" aria-live="polite">
+        <div id="boot-logo">CABINET <span>KO</span></div>
+        <div id="boot-bar"><i id="boot-fill"></i></div>
+        <div id="boot-msg">LOADING</div>
+    </div>
+    <script src="./boot.js"></script>
+</body>
+</html>
